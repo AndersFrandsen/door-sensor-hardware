@@ -45,6 +45,11 @@ The AP2112K-3.3 LDO (U2) regulates the USB supply to 3.3 V before it is OR-ed wi
 
 ## Schematic
 
+[schematic.pdf](schematic.pdf)
+
 ## PCB
 
-## Assembled Board
+| Front | Back |
+|-------|------|
+| ![PCB front](pcb_front.png) | ![PCB back](pcb_back.png) |
+
